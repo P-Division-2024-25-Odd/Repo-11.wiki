@@ -1,4 +1,4 @@
-## PUGH CHAT
+##5. PUGH CHAT
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
@@ -13,7 +13,7 @@ score + |   | 19 |   | 28 | 22
 score - |   | 9 |   | 6 | 6
 Total |   | 10 |   | 22 | 16
 
-## JUSTIFICATION FOR SCORE GIVEN
+##5.1 JUSTIFICATION FOR SCORE GIVEN
 Design no. |Objective |score Allocated| Justification for score
 --|--|--|--
 1 | ease to use | + | it has digital display and gives clear instructions
