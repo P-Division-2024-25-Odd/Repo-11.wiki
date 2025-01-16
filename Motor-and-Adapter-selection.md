@@ -1,1 +1,39 @@
 ### Motor and Adapter selection
+
+# 7.1 MOTOR SIZING CALCULATIONS
+
+Circle diameter=8cm radius=5cm thickness=6mm
+
+Small circle diameter= 1cm
+thickness=6mm
+
+Mass=Density*volume
+(density of acrylic=1190kg/m^3) volume =3.14(0.1)^2 *6 *10^-3
+
+Volume of center circle =18.85210^-5 m^3 volume =3.14(75 * 10^-3)^2 *6 *10^-3
+
+Volume of one small circle =106042.5*10^-9 m^3
+
+Volume of all small gears =4* 106042.5 10^-9 m^3 = 42.24170 10^-5 m^3
+
+Total volume of acrylic sheet =61.269 *10^-5 m^3
+
+Mass of acrylic sheet =density volume
+=1190 61.269* 10^-5 =72910 *10 ^-5 kg
+
+Motor weight =288 g= 288* 10^-3 kg Total mass = 729.1011* 10^-3 +288 *10 ^-3 = 1017.1011 *10^-3 kg
+
+Force =m * g =1017.1011* 10^-3 * 9.8 =9967.590*10 ^-3 N
+
+Total force =0.5 * 9967.590* 10^-3N = 4.983 N
+
+Torque = force * distance =4.983* 10^-3 *87.5 =4.360 kg cm.
+
+THEREFORE:-THE MOTOR SELECTED IS NEAMA 17 STEPPER MOTOR WHICH CAN PRODUCE A TORQUE OF 4.2 Kg-cm HAS AA CURRENT RATING OF 1.5A
+
+# 7.2 ADAPTER CALCULATIONS:
+ADAPTER SELECTION: POWER VALUE=2 * 5 * 1.2=12V
+
+BASED ON THE POWER VALUE CALCULATIONS A 12V-1A ADAPTER IS SUITABLE TO RUN THE MOTORS.
+
+[ Add a custom footer](https://github.com/P-Division-2024-25-Odd/Repo-12/wiki/_new?wiki%5Bname%5D=_Footer)
